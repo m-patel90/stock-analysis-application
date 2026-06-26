@@ -1,0 +1,5 @@
+<div class="detail">
+  <h2>{{symbol}} - Last: {{lastPrice}}</h2>
+  <button (click)="refresh()">Refresh</button>
+  <div echarts [options]="options" class="chart"></div>
+</div>

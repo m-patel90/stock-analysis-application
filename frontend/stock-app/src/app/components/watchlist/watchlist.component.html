@@ -1,0 +1,13 @@
+<div class="watchlist">
+  <h2>Shared Watchlist</h2>
+  <div class="add">
+    <input [(ngModel)]="newSymbol" placeholder="Symbol" />
+    <button (click)="add()">Add</button>
+  </div>
+  <ul>
+    <li *ngFor="let item of items">
+      <span class="sym" (click)="open(item.symbol)">{{item.symbol}}</span>
+      <button (click)="remove(item.symbol)">Remove</button>
+    </li>
+  </ul>
+</div>

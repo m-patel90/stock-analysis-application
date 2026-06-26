@@ -1,0 +1,18 @@
+<div class="upload">
+  <h2>Upload Fundamentals</h2>
+  <div>
+    <input [(ngModel)]="symbol" placeholder="Symbol" />
+  </div>
+  <div>
+    <input [(ngModel)]="fileType" placeholder="File Type (e.g., application/pdf)" />
+  </div>
+  <div>
+    <input type="file" (change)="onFile($event)" />
+  </div>
+  <button (click)="upload()">Upload</button>
+
+  <h3>Recently uploaded</h3>
+  <ul>
+    <li *ngFor="let f of uploaded">{{f.symbol}} - {{f.fileName}} ({{f.fileType}})</li>
+  </ul>
+</div>
