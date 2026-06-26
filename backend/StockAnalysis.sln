@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockAnalysis.Api", "src/StockAnalysis.Api/StockAnalysis.Api.csproj", "{A1E7F85E-6A2E-4D4B-8F1D-4B4A5AF916A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockAnalysis.Api.Tests", "tests/StockAnalysis.Api.Tests/StockAnalysis.Api.Tests.csproj", "{2E24D6E3-1FC7-49D2-8C8D-738339FB6E0E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1E7F85E-6A2E-4D4B-8F1D-4B4A5AF916A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1E7F85E-6A2E-4D4B-8F1D-4B4A5AF916A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1E7F85E-6A2E-4D4B-8F1D-4B4A5AF916A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1E7F85E-6A2E-4D4B-8F1D-4B4A5AF916A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E24D6E3-1FC7-49D2-8C8D-738339FB6E0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E24D6E3-1FC7-49D2-8C8D-738339FB6E0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E24D6E3-1FC7-49D2-8C8D-738339FB6E0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E24D6E3-1FC7-49D2-8C8D-738339FB6E0E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

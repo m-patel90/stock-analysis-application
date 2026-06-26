@@ -1,0 +1,33 @@
+{
+  "name": "stock-app",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/animations": "17.3.7",
+    "@angular/common": "17.3.7",
+    "@angular/compiler": "17.3.7",
+    "@angular/core": "17.3.7",
+    "@angular/forms": "17.3.7",
+    "@angular/platform-browser": "17.3.7",
+    "@angular/platform-browser-dynamic": "17.3.7",
+    "@angular/router": "17.3.7",
+    "rxjs": "7.8.1",
+    "zone.js": "0.14.5",
+    "@microsoft/signalr": "8.0.5",
+    "ngx-echarts": "17.3.0",
+    "echarts": "5.5.0",
+    "technicalindicators": "3.1.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "17.3.7",
+    "@angular/cli": "17.3.7",
+    "@angular/compiler-cli": "17.3.7",
+    "typescript": "5.4.5",
+    "sass": "1.77.2"
+  }
+}

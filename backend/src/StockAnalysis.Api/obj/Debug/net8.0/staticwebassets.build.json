@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "FGMf+4RwzWjzH6OTBzl6f/i9+1Yddrk41rFXz/g8JOc=",
+  "Source": "StockAnalysis.Api",
+  "BasePath": "_content/StockAnalysis.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

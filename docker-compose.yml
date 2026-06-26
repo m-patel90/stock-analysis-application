@@ -1,0 +1,32 @@
+version: '3.9'
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Your_password123
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql-data:/var/opt/mssql
+  api:
+    build:
+      context: ./backend/src/StockAnalysis.Api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    ports:
+      - "5000:5000"
+    depends_on:
+      - sqlserver
+    volumes:
+      - uploads:/data/uploads
+  web:
+    build:
+      context: ./frontend/stock-app
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+volumes:
+  mssql-data:
+  uploads:
